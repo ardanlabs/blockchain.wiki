@@ -1,0 +1,106 @@
+<img src="https://www.ardanlabs.com/images/ardanlabs-logo.svg" width="250">
+
+## Ultimate Blockchain 1.0
+
+_This course teaches you how blockchain technology works by implementing a reference implementation of a blockchain in Go._
+
+From the beginning of the course, you will pair-program with your instructor Bill Kennedy as he walks you through the **design philosophies**, **architectural decisions**, and **best practices** as they apply to engineering a blockchain.
+
+_For further class information, please see the **[Class Schedule](https://www.eventbrite.com/o/ardan-labs-7092394651)**_
+
+## Ultimate Blockchain 1.0 - Course Curriculum
+
+### 1.0 - Introduction
+Introduction to the class and all the engineering that you will learn.
+
+- 1.1: Design Philosophy, Guidelines, What to Expect
+- 1.2: Tooling to Install
+- 1.3: Initial Code for the Project
+
+### 2.0 - Blockchain Fundamentals
+An understanding of what a blockchain is and the different parts that need to be coded.
+
+- 2.1: Blockchain Fundamentals
+- 2.2: Genesis
+- 2.3: Transactions and Blocks
+- 2.4: Digital Signatures
+- 2.5: Account Management
+- 2.6: Memory Pooling
+- 2.7: Mining and Consensus
+- 2.8: Fraud Detection
+
+### 3.0 - Genesis
+We start with the genesis package and defining the global settings for the blockchain.
+
+- 3.1: What is Genesis
+- 3.2: Configuration Options
+- 3.3: Reading From Disk
+
+### 4.0 - Digital Signature
+We understand what it means to sign a piece of data digitally and write code that can support this.
+
+- 4.1: What is a Digital Signature
+- 4.2: Hashing
+- 4.3: Stamping
+- 4.4: Signing
+- 4.5: Addressing
+- 4.6: Verification
+
+### 5.0 - Database
+We understand how to structure the blockchain database, both on disk and in memory.
+
+- 5.1: What is Inside the Blockchain Database
+- 5.2: Transaction Types
+- 5.3: Accounting
+- 5.4: Block Types
+
+### 6.0 - Cryptographic Audit Trails
+We understand how to provide cryptographic audit trails into the database.
+
+- 6.1: What is a Cryptographic Audit Trail
+- 6.2: Chaining
+- 6.3: Merkle Tree Proofs
+- 6.4: Account Database Proof
+
+### 7.0 - Memory Pools
+We understand the importance of memory pooling and implement the mempool.
+
+- 7.1: What is a Mempool
+- 7.2: Storing Transactions
+- 7.3: Transaction Selection
+
+### 8.0 - Accepting Signed Transactions
+We understand how to send and receive a signed transaction.
+
+- 8.1: Handler function
+- 8.2: Transaction Signature Verification
+- 8.3: Mempool Inclusion
+
+### 9.0 - Mining
+We understand the concept of mining and consensus. We focus on Proof Of Work consensus but will briefly talk about Proof Of Stake as well.
+ 
+- 9.1: What is Consensus and Mining
+- 9.2: Proof Of Work Algorithm
+- 9.3: Implement Mining Workflow
+
+### 10.0 - Storage
+We understand how to store mined blocks to disk and how to read these blocks on startup to recover the state of the database.
+
+- 10.1: Storage Options
+- 10.2: Writing Blocks
+- 10.3: Reading and Searching Blocks
+
+### 11.0 - Peer To Peer Networks
+We understand how to implement a peer to peer network so other nodes can participate in the blockchain.
+
+- 11.1: What is the P2P Network
+- 11.2: Peer Discovery
+- 11.3: Sharing Transactions
+- 11.4: Sharing Blocks
+
+### 12.0 - Wallets
+We understand the fundamentals of wallets and build a wallet to interact with the node.
+
+- 12.1: Chrome Plugin Basics
+- 12.2: Javascript Support
+- 12.3: Send Signed Transaction
