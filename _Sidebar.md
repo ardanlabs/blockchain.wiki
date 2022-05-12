@@ -1,11 +1,4 @@
-* [Home](https://github.com/ardanlabs/service/wiki/home)
-* Getting Started
-	* [Requirements](https://github.com/ardanlabs/service/wiki/requirements)
-	* [Go Modules](https://github.com/ardanlabs/service/wiki/go-modules)
-* Running The Project
-	* [KIND](https://github.com/ardanlabs/service/wiki/running-kind)
-	* [GCP](https://github.com/ardanlabs/service/wiki/running-gcp)
-* Security
-	* [Getting Started](https://github.com/ardanlabs/service/wiki/security-getting-started)
-	* [Steps](https://github.com/ardanlabs/service/wiki/security-steps)
-* [Course Outline](https://github.com/ardanlabs/service/wiki/course-outline)
+* [Home](https://github.com/ardanlabs/blockchain/wiki/home)
+* [Getting Started](https://github.com/ardanlabs/blockchain/wiki/requirements)
+* [Running The Project](https://github.com/ardanlabs/blockchain/wiki/running)
+* [Course Outline](https://github.com/ardanlabs/blockchain/wiki/course-outline)
