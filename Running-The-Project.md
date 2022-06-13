@@ -78,6 +78,22 @@ $ go run app/wallet/cli/main.go send -a kennedy -n 3 -t 0xa988b1866EaBF72B4c53b5
 $ go run app/wallet/cli/main.go send -a pavel -n 3 -t 0x6Fe6CF3c8fF57c58d24BfC869668F48BCbDb3BD9 -v 250
 ```
 
+### Consensus
+
+The default is Proof Of Work and the two blocks that come with the project are built on this protocol. If you want to try running Proof of Authority, change the setting in main.go for the node.
+
+```
+State struct {
+	Beneficiary    string   `conf:"default:miner1"`
+	DBPath         string   `conf:"default:zblock/miner1/"`
+	SelectStrategy string   `conf:"default:Tip"`
+	OriginPeers    []string `conf:"default:0.0.0.0:9080"`
+	Consensus      string   `conf:"default:POW"`            <- Change to POA
+}
+``` 
+
+Then remove the existing blocks from the `zblock` folder and run the `make up` and `make up2` commands.
+
 ### Other Functionality
 
 Please review the project's makefile for other commands and options.
