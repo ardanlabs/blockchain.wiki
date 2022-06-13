@@ -11,7 +11,7 @@ This class tries to teach to the core design philosophies for blockchain technol
 This project contains the following features:
 
 * Ground up architecture and design for blockchain.
-* Proof of Work and Proof of Athority consensus model.
+* Proof of Work and Proof of Authority consensus model.
 * Account balance management.
 * Mempool and transaction selection algorithms.
 * Peer to peer networking over HTTP.
