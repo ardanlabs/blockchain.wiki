@@ -1,12 +1,12 @@
 <img src="https://www.ardanlabs.com/images/ardanlabs-logo.svg" width="250">
 
-## Ultimate Blockchain 1.0
+## Ultimate Go: Advanced Engineering 1.0
 
 Learn advanced Go concepts by building a reference implementation of a blockchain in Go! The goal of this class is to share how to code complex engineering tasks required to build a blockchain technology. From the beginning, you will pair program with the instructor, walking through the design philosophies and guidelines used to engineer the code. Throughout the class, you will learn more about Go and the advanced engineering features of the language.
 
 _For further class information, please see the **[Class Schedule](https://www.eventbrite.com/o/ardan-labs-7092394651)**_
 
-## Ultimate Blockchain 1.0 - Course Curriculum
+## Course Curriculum
 
 ### 1.0 - Introduction
 Introduction to the class and all the engineering that you will learn.
