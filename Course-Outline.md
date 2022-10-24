@@ -21,9 +21,10 @@ An understanding of how a blockchain is a single, append-only, publicly availabl
 - 2.1: Introduction
 - 2.2: Auditable/Transparent Database
 - 2.3: Ownership
-- 2.4: Atomic Appends
-- 2.5: Pending Records
-- 2.6: Incentive
+- 2.4: Consensus PoW
+- 2.5: Consensus PoS/PoA
+- 2.6: Higher Throughput
+- 2.7: Incentive
 
 ### 3.0 - Genesis
 We start with the genesis package and defining the global settings for the blockchain.
