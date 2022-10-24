@@ -19,13 +19,12 @@ Introduction to the class and all the engineering that you will learn.
 An understanding of how a blockchain is a single, append-only, publicly available, transparent, and cryptographically auditable database that runs in a distributed and decentralized environment.
 
 - 2.1: Introduction
-- 2.2: Auditable Database
-- 2.3: Transparency
-- 2.4: Ownership
-- 2.5: Liveness and Replication
-- 2.6: Atomic Appends
-- 2.7: Pending Records
-- 2.8: Incentive
+- 2.2: Auditable/Transparent Database
+- 2.3: Ownership
+- 2.4: Liveness and Replication
+- 2.5: Atomic Appends
+- 2.6: Pending Records
+- 2.7: Incentive
 
 ### 3.0 - Genesis
 We start with the genesis package and defining the global settings for the blockchain.
