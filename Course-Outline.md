@@ -15,17 +15,17 @@ Introduction to the class and all the engineering that you will learn.
 - 1.2: Tooling to Install
 - 1.3: Initial Code for the Project
 
-### 2.0 - Blockchain Fundamentals
-An understanding of what a blockchain is and the different parts that need to be coded.
+### 2.0 - Practical Uses Of Blockchain Technology
+An understanding of how a blockchain is a single, append-only, publicly available, transparent, and cryptographically auditable database that runs in a distributed and decentralized environment.
 
-- 2.1: Blockchain Fundamentals
-- 2.2: Genesis
-- 2.3: Transactions and Blocks
-- 2.4: Digital Signatures
-- 2.5: Account Management
-- 2.6: Memory Pooling
-- 2.7: Mining and Consensus
-- 2.8: Fraud Detection
+- 2.1: Introduction
+- 2.2: Auditable Database
+- 2.3: Transparency
+- 2.4: Ownership
+- 2.5: Liveness and Replication
+- 2.6: Atomic Appends
+- 2.7: Pending Records
+- 2.8: Incentive
 
 ### 3.0 - Genesis
 We start with the genesis package and defining the global settings for the blockchain.
