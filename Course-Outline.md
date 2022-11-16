@@ -48,7 +48,7 @@ We understand how to structure the blockchain database, both on disk and in memo
 - 5.1: What is Inside the Blockchain Database
 - 5.2: Transaction Types
 - 5.3: Accounting
-- 5.4: Block Types
+- 5.4: Database Management
 
 ### 6.0 - Cryptographic Audit Trails
 We understand how to provide cryptographic audit trails into the database.
