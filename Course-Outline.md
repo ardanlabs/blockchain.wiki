@@ -50,27 +50,28 @@ We understand how to structure the blockchain database, both on disk and in memo
 - 5.3: Accounting
 - 5.4: Database Management
 
-### 6.0 - Cryptographic Audit Trails
-We understand how to provide cryptographic audit trails into the database.
-
-- 6.1: What is a Cryptographic Audit Trail
-- 6.2: Chaining
-- 6.3: Merkle Tree Proofs
-- 6.4: Account Database Proof
-
-### 7.0 - Memory Pools
+### 6.0 - Memory Pools
 We understand the importance of memory pooling and implement the mempool.
 
-- 7.1: What is a Mempool
-- 7.2: Storing Transactions
-- 7.3: Transaction Selection
+- 6.1: What is a Mempool
+- 6.2: Storing Transactions
+- 6.3: Transaction Selection
 
-### 8.0 - Accepting Signed Transactions
+### 7.0 - Accepting Signed Transactions
 We understand how to send and receive a signed transaction.
 
-- 8.1: Handler function
-- 8.2: Transaction Signature Verification
-- 8.3: Mempool Inclusion
+- 7.1: Handler function
+- 7.2: Transaction Signature Verification
+- 7.3: Mempool Inclusion
+
+### 8.0 - Blocks and Cryptographic Audit Trails
+We understand how to provide cryptographic audit trails into the database.
+
+- 8.1: What is a Cryptographic Audit Trail
+- 8.2: Block Types
+- 8.3: Chaining
+- 8.4: Merkle Tree Proofs
+- 8.5: Account Database Proof
 
 ### 9.0 - Mining
 We understand the concept of mining and consensus. We focus on Proof Of Work consensus but will briefly talk about Proof Of Stake as well.
