@@ -95,9 +95,15 @@ We understand how to implement a peer to peer network so other nodes can partici
 - 11.3: Sharing Transactions
 - 11.4: Sharing Blocks
 
-### 12.0 - Wallets
+### 12.0 - Proof of Authority Consensus
+We introduce a new consensus model for mining blocks.
+12.1: What is PoA consensus
+12.2: Reviewing the basic algorithm
+12.3: Adding Woker and State Support
+
+### 13.0 - Wallets
 We understand the fundamentals of wallets and build a wallet to interact with the node.
 
-- 12.1: Chrome Plugin Basics
-- 12.2: Javascript Support
-- 12.3: Send Signed Transaction
+- 13.1: Chrome Plugin Basics
+- 13.2: Javascript Support
+- 13.3: Send Signed Transaction
